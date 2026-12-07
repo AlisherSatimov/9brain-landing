@@ -1,0 +1,23 @@
+# bog'liqliklar
+node_modules/
+
+# Next.js build
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# maxfiy sozlamalar
+.env
+.env*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Claude Code mahalliy sozlamalari
+.claude/settings.local.json
+
+# tizim fayllari
+.DS_Store
+npm-debug.log*
